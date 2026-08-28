@@ -1,0 +1,13 @@
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\bin\Debug\CGPA_Calculator.exe.config
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\bin\Debug\CGPA_Calculator.exe
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\bin\Debug\CGPA_Calculator.pdb
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.csproj.AssemblyReference.cache
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.Home.resources
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.Properties.Resources.resources
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.csproj.GenerateResource.cache
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.exe
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.pdb
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.exe.config
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.CurrentCgpa.resources
+C:\Users\f.a.i.s.a.l\Desktop\CGPA_Calculator\obj\Debug\CGPA_Calculator.OverallCgpa.resources

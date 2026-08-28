@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\overallcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:overallcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|c:\\users\\f.a.i.s.a.l\\desktop\\cgpa_calculator\\overallcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:overallcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|c:\\users\\f.a.i.s.a.l\\desktop\\cgpa_calculator\\currentcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:currentcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|c:\\users\\f.a.i.s.a.l\\desktop\\cgpa_calculator\\currentcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:currentcgpa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BD1405-8277-436E-A360-F6338D30FD90}|CGPA_Calculator.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\Home.cs",
+              "RelativeToolTip": "Home.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T18:23:39.562Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\Home.cs [Design]",
+              "RelativeToolTip": "Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T18:23:21.842Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrentCgpa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\CurrentCgpa.cs",
+              "RelativeDocumentMoniker": "CurrentCgpa.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\CurrentCgpa.cs [Design]",
+              "RelativeToolTip": "CurrentCgpa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:26:56.38Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrentCgpa.cs",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\CurrentCgpa.cs",
+              "RelativeDocumentMoniker": "CurrentCgpa.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\CurrentCgpa.cs",
+              "RelativeToolTip": "CurrentCgpa.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAAAAAEQBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:15:58.716Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OverallCgpa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\OverallCgpa.cs",
+              "RelativeDocumentMoniker": "OverallCgpa.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\OverallCgpa.cs [Design]",
+              "RelativeToolTip": "OverallCgpa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T18:24:22.858Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OverallCgpa.cs",
+              "DocumentMoniker": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\OverallCgpa.cs",
+              "RelativeDocumentMoniker": "OverallCgpa.cs",
+              "ToolTip": "C:\\Users\\f.a.i.s.a.l\\Desktop\\CGPA_Calculator\\OverallCgpa.cs",
+              "RelativeToolTip": "OverallCgpa.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAQwPsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:47:00.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
